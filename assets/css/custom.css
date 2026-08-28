@@ -31,7 +31,7 @@
 }
 
 .footer-copyright .sep {
-  color: #f5b342;
+  color: #1a73e8;
   margin: 0 8px;
 }
 
@@ -41,7 +41,7 @@
 }
 
 .footer-copyright .footer-link {
-  color: #f5b342;
+  color: #1a73e8;
   text-decoration: none;
   font-weight: 600;
   transition: 0.3s;
@@ -79,7 +79,7 @@
 .cta-section {
     position: relative;
     padding: 60px 0;
-    background: #1a73e8;
+    background: #dceaff;
     overflow: hidden;
     text-align: center;
 }
@@ -88,7 +88,7 @@
 .cta-overlay {
     position: absolute;
     inset: 0;
-    background: rgba(26, 115, 232, 0.85);
+    background: #dceaff;
     z-index: 1;
 }
 
@@ -96,35 +96,36 @@
 .cta-tag {
     display: inline-block;
     background: rgba(255, 255, 255, 0.10);
-    color: #ffffff;
+    color: #0a165e;
     font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 1px;
     text-transform: uppercase;
     padding: 6px 18px;
     border-radius: 50px;
-    border: 1px solid rgba(255, 255, 255, 0.15);
+    border: 1px solid #0a165e;
     margin-bottom: 18px;
     animation: fadeInDown 0.8s ease;
 }
 
 .cta-tag i {
-    color: #f5b342;
+    color: #1a73e8;
     margin-right: 6px;
 }
 
 /* Heading */
 .cta-heading {
+    font-family: "Rajdhani", sans-serif;
     font-size: 3.2rem;
     font-weight: 700;
-    color: #ffffff;
+    color: #0a165e;
     line-height: 1.2;
     margin-bottom: 14px;
     animation: fadeInUp 0.8s ease;
 }
 
 .cta-heading .highlight {
-    color: #f5b342;
+    color: #1a73e8;
     position: relative;
 }
 
@@ -136,7 +137,7 @@
     bottom: 2px;
     width: 100%;
     height: 4px;
-    background: #f5b342;
+    background: #1a73e8;
     border-radius: 4px;
     opacity: 0.4;
 }
@@ -144,7 +145,8 @@
 /* Sub Text */
 .cta-subtext {
     font-size: 1.15rem;
-    color: rgba(255, 255, 255, 0.85);
+    color: #585b6f;
+    font-family: "Inter", sans-serif;
     max-width: 600px;
     margin: 0 auto 30px;
     line-height: 1.7;
@@ -175,15 +177,15 @@
 
 /* Primary Button — Gold */
 .cta-btn-primary {
-    background: #f5b342;
+    background: #1a73e8;
     color: #0b1a2e;
-    border-color: #f5b342;
+    border-color: #1a73e8;
     box-shadow: 0 8px 25px rgba(245, 179, 66, 0.3);
 }
 
 .cta-btn-primary:hover {
     background: transparent;
-    color: #f5b342;
+    color: #1a73e8;
     transform: translateY(-4px);
     box-shadow: 0 14px 35px rgba(245, 179, 66, 0.15);
 }
@@ -197,8 +199,8 @@
 
 .cta-btn-outline:hover {
     background: rgba(255, 255, 255, 0.08);
-    border-color: #f5b342;
-    color: #f5b342;
+    border-color: #1a73e8;
+    color: #1a73e8;
     transform: translateY(-4px);
 }
 
@@ -213,18 +215,18 @@
     align-items: center;
     justify-content: center;
     gap: 10px;
-    color: rgba(255, 255, 255, 0.85);
+    color: #585b6f;
     font-size: 0.95rem;
     font-weight: 500;
     padding: 8px 16px;
     border-radius: 50px;
     background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    border: 1px solid #585b6f;
     transition: all 0.3s ease;
 }
 
 .cta-usp-item i {
-    color: #f5b342;
+    color: #1a73e8;
     font-size: 1.2rem;
 }
 

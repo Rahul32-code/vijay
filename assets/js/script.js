@@ -1,32 +1,3 @@
-/*
-	Author       :	Themesfamily
-	Template Name:	TechCore – IT Solutions & Technology Multipage HTML Template
-	Version      :	1.0.0
-	
-/***************************************************
-==================== JS ======================
-****************************************************
-01. PRELOADER JS
-02. ATTACHMENT IMAGE JS
-03.	STICKY HEADER JS
-04. MOBILE MENU 
-05. SCROLL MENU
-06. BACK TO TOP
-07. Star Home Slider JS
-08. Star Gallary JS
-09. Star Service JS
-10. Star Team JS
-11. Star Client JS
-12. WOW SCROLL
-13. START PARTNER LOGO JS
-	--Star Counter
-14. LIGHTCASE JS
-15. NICE SELECT JS
-16. GSAP JS
-17. MAILCHAMP JS
-18. MARQUEE JS
-
-****************************************************/
 
 (function ($) {
     "use strict";

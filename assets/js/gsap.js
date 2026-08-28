@@ -1,23 +1,3 @@
-/*
-|-----------------------------------------------------
-| Template Name: TechCore – IT Solutions & Technology Multipage HTML Template
-| Developer: Themesfamily
-|-----------------------------------------------------
-*/
-/***************************************************
-==================== JS ======================
-****************************************************
-00. Configuration Check
-01. GSAP Plugin Registration
-02.	LENIS SMOOTH SCROLLING
-04. GSAP Custom Cursor Implementation
-05. GSAP Text Split Animation
-06. GSAP Image Spread / Reveal Animation
-07. GSAP 3D Scale and Fade Animation
-08. GSAP Dynamic Fade-In Animations (General)
-09. GSAP Parallax Zoom Animation
-10. MAIN INITIALIZATION FUNCTION
-****************************************************/
 
 (function ($) {
     "use strict";

@@ -1,47 +1,4 @@
-/*
-    Template Name: TechCore – IT Solutions & Technology Multipage HTML Template
-    Author: Themesfamily
-    Description: This is Multi IT and Corporate, Technology template etc.
-    Version: 1.0.0
 
------------------------------------------------------------------------------------
-*/
-/*=============================================================
-    CSS INDEX
-    =============================
-    01. GENERAL STYLE (BODY, LINK COLOR,COMMON CLASSES, SECTION TITLE, PRELOADER, SCROLL TO TOP, BTN, SECTION PADDING etc)
-    02. START BOOTSTRAP NAVIGATION OVERRIDES
-    03. START HOME DESIGN
-		--START SLICK SLIDER DESIGN
-    04. START ABOUT DESIGN 
-    05. START SERVICE DESIGN
-    06. START GALLERY DESIGN 
-	07. START PRICING DESIGN
-	08.  START TEAM DESIGN START CLIENT DESIGN 
-	09. START CHOOSE DESIGN 
-		---START PPROCESS DESIGN
-		---START COUNTER DESIGN
-	10. START CLIENT DESIGN
-	11. START BLOG DESIGN
-		---START BREADCRUMB DESIGN
-		---START BLOG DETAILS DESIGN
-		---START TEAM DETAILS DESIGN
-		---START SERVICE DETAILS DESIGN
-		---START GALLERY DETAILS DESIGN
-		---START BLOG COMMENT DESIGN
-		---START SIDEBAR DESIGN 
-		---START ERROR DESIGN 
-		---START PAGINATION DESIGN
-	12. START FAQ DESIGN
-		---START COMPANY PARTNER LOGO
-		---START NEWSLETTER DESIGN
-	13. START CONTACT DESIGN
-	13. START FOOTER DESIGN
-		---START SLICK DESIGN
-  =============================================================*/
-/*----------------------------------------*/
-/*  01. GENERAL STYLE
-/*----------------------------------------*/
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=Rajdhani:wght@300;400;500;600;700&amp;display=swap');
 * {
     margin: 0;

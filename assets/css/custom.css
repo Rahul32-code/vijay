@@ -311,3 +311,22 @@
         padding: 5px 10px;
     }
 }
+
+@media (max-width: 767px) {
+    .logo-black,
+    .logo-white {
+        max-width: 140px;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .logo-black,
+    .logo-white {
+        max-width: 160px;
+    }
+}
+@media (min-width: 992px) {
+    .logo-black,
+    .logo-white {
+        max-width: 180px;
+    }
+}

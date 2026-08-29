@@ -1136,8 +1136,12 @@ input[type="color"] {
     .atf-main-menu > nav > ul > li {
         margin-right: 30px;
     }
-    .atf-site-header.atf-style1 {
+    /* .atf-site-header.atf-style1 {
         padding: 15px 0;
+    } */
+    .container.p-15 {
+        padding-top: 15px;
+        padding-bottom: 15px;
     }
 }
 /* Arrow icon insert style */
